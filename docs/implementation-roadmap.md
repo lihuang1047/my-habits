@@ -15,7 +15,7 @@ This document outlines the phased implementation plan for the `my-habits` applic
 - [ ] Initialize SvelteKit project: `npm create svelte@latest my-habits`
 - [ ] Select options: TypeScript, ESLint, Prettier, TailwindCSS
 - [ ] Install additional dependencies:
-  - `better-sqlite3` or `@prisma/client` + `prisma`
+  - `better-sqlite3`
   - `date-fns` or similar date utility library
 - [ ] Configure TailwindCSS with custom theme (light mode, zinc/slate colors)
 - [ ] Set up project structure (create directories per component architecture)
@@ -115,6 +115,7 @@ This document outlines the phased implementation plan for the `my-habits` applic
   - `ui.ts` - UI state (selected date, toasts, modals)
 - [ ] Create utility functions (`src/lib/utils/`):
   - `date.ts` - Date formatting and manipulation
+  - `streak.ts` - Streak calculation utilities
   - `validation.ts` - Input validation
 - [ ] Implement root layout (`src/routes/+layout.svelte`):
   - Mobile bottom navigation
@@ -306,7 +307,6 @@ This document outlines the phased implementation plan for the `my-habits` applic
 - [ ] Review and optimize TailwindCSS usage
 - [ ] Add keyboard shortcuts
 - [ ] Improve accessibility (ARIA labels, focus management)
-- [ ] Performance audit with Lighthouse
 
 ### Deliverables
 - Polished, performant application
@@ -407,7 +407,7 @@ Assuming a single developer working part-time:
 - Phase 1 (Database) must be complete before Phase 2 (API)
 - Phase 2 (API) must be complete before Phase 4-7 (UI features)
 - Phase 3 (UI Components) should be done before Phase 4-7
-- Phase 6 (Heatmap) depends on Phase 5 (Checklist) for log data
+- Phase 6 (Heatmap) depends on Phase 2 (API) for log data
 - Phase 7 (Analytics) can be done in parallel with Phase 6
 - Phase 8 (Bulk Operations) depends on Phase 6 (Heatmap)
 - Phase 10 (Docker) can be done at any time after Phase 2

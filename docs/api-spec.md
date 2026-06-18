@@ -9,14 +9,6 @@ This document defines all API endpoints for the `my-habits` SvelteKit applicatio
 
 ---
 
-## Authentication
-Since this is a single-user application, authentication is optional but recommended for deployment. If implemented, use a simple API key or basic auth header:
-```
-Authorization: Bearer <API_KEY>
-```
-
----
-
 ## Error Response Format
 All endpoints return errors in the following format:
 ```json
@@ -62,6 +54,8 @@ List all habits with optional filtering.
 }
 ```
 
+**Note:** The `tags` field is populated by joining with the `habit_tags` junction table and `tags` table. The API performs a LEFT JOIN to retrieve all associated tag names for each habit.
+
 ---
 
 ### POST /api/habits
@@ -78,7 +72,7 @@ Create a new habit.
 
 **Fields:**
 - `name` (string, required): Habit name (max 100 chars)
-- `active_days` (string, required): 7-character binary string (Mon-Sun), e.g., `"1111111"` for daily
+- `active_days` (string, optional): 7-character binary string (Mon-Sun), e.g., `"1111111"` for daily. Defaults to `"1111111"` if not provided.
 - `tags` (array of strings, optional): Array of tag names
 
 **Response (201):**
@@ -195,15 +189,6 @@ Create a log entry (mark habit as complete for a date).
 ```
 
 **Error (409):** Log already exists for this habit and date
-
----
-
-### DELETE /api/logs/[id]
-Delete a log entry.
-
-**Response (204):** No content
-
-**Error (404):** Log not found
 
 ---
 

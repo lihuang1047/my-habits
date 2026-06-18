@@ -20,7 +20,7 @@ This section provides the fastest way to get `my-habits` up and running.
     npm install
     ```
 3.  **Set up the database**:
-    *   Initialize the SQLite database schema. (Detailed instructions will be provided here once implemented, likely involving a `prisma migrate` or a custom script).
+    *   Initialize the SQLite database schema. See [Phase 1: Database Layer](./docs/implementation-roadmap.md#phase-1-database-layer) in the implementation roadmap for detailed instructions.
 4.  **Run the development server**:
     ```bash
     npm run dev
@@ -57,6 +57,9 @@ This project follows a clear structure to keep development organized and maintai
     *   [`PRD.md`](./docs/PRD.md): Product Requirements Document.
     *   [`db-schema.md`](./docs/db-schema.md): Detailed SQLite database schema.
     *   [`unraid-deployment.md`](./docs/unraid-deployment.md): Instructions for deploying on Unraid.
+    *   [`api-spec.md`](./docs/api-spec.md): Complete API route specifications.
+    *   [`component-architecture.md`](./docs/component-architecture.md): SvelteKit component structure and data flow patterns.
+    *   [`implementation-roadmap.md`](./docs/implementation-roadmap.md): Phased implementation plan.
 *   **`/src`**: The core SvelteKit application source code, including both frontend components and server-side logic (routes and API endpoints).
     *   `/src/lib`: Shared Svelte components and server-side utilities (e.g., database client, streak calculation logic).
     *   `/src/routes`: Svelte pages and server-side functions (API routes, form actions).

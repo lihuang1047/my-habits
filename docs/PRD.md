@@ -4,7 +4,7 @@
 `my-habits` is a lightweight, single-user, self-hosted habit tracking web application. The goal of the application is to help a single user track daily routines and recurring habits, visualize consistency over time, and analyze performance streaks without external dependencies, public cloud accounts, or complex multi-tenant overhead.
 
 ### Key Success Criteria:
-*   Extremely lightweight and fast (under 100ms load time on local LAN).
+*   Extremely lightweight and fast.
 *   Simple, keyboard/touch-friendly daily logging.
 *   Beautiful, Github-style heatmap visualization.
 *   Seamless deployment on Unraid OS via Docker.
@@ -22,7 +22,7 @@
 ### 3.1. Habit Management
 *   **Create Habit**: Create a tracked activity with the following parameters:
     *   `Name` (e.g., "Practice Singing")
-    *   `Schedule`: Select active days of the week (e.g., Daily, or Mon/Wed/Fri, or Weekends).
+    *   `Schedule`: Select active days of the week (e.g., Daily, or Mon/Wed/Fri, or Weekends). Defaults to daily (all days active).
     *   `Tags`: Optional string tags/labels for grouping/categorization (e.g., `Music`, `Health`).
     *   `Archived`: A boolean flag to hide habits no longer tracked without losing historical data.
 *   **Edit Habit**: Modify name, schedule, or tags of an existing habit.
@@ -35,7 +35,7 @@
 
 ### 3.3. Historic Log Back-filling & Heatmap
 *   **Yearly Contribution Grid**: A GitHub-style 53-week heatmap for each habit.
-    *   Columns are weeks (Sunday to Saturday), rows are days of the week.
+    *   Columns are days of the week (Sunday to Saturday), rows are weeks.
     *   Color opacity represents completion status (completed = solid color, pending/active = empty, scheduled off = muted empty/grey).
 *   **Interactive Toggling**: Clicking any cell in the heatmap toggles that date's completion status immediately. This allows rapid historical data entry from physical notebooks.
 
@@ -52,7 +52,7 @@ For each habit, the application must compute and display:
 
 ### 4.1. Tech Stack
 *   **Framework**: SvelteKit (for fast page loading, reactivity, and built-in server-side endpoints).
-*   **Database**: SQLite via Prisma or `better-sqlite3`. SQLite keeps data local, persistent, and highly portable.
+*   **Database**: SQLite via `better-sqlite3`. SQLite keeps data local, persistent, and highly portable.
 *   **Styling**: TailwindCSS (light mode by default, modern, minimalist typography).
 *   **Docker Container**: A single multi-stage Docker build that compiles the frontend, packages the Node runtime, and exposes port `3000`.
 

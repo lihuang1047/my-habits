@@ -60,9 +60,8 @@ src/
 │   └── api/
 │       ├── habits/
 │       │   ├── +server.ts
-│       │   ├── [id]/
-│       │   │   └── +server.ts
 │       │   └── [id]/
+│       │       ├── +server.ts
 │       │       └── tags/
 │       │           └── +server.ts
 │       ├── logs/
@@ -451,11 +450,11 @@ src/
 ---
 
 ### `schema.ts`
-**Purpose:** Database schema definitions (if using Prisma or similar ORM).
+**Purpose:** Database schema definitions and TypeScript types.
 
 **Exports:**
-- Table schemas matching `db-schema.md`
-- Type definitions for TypeScript
+- TypeScript type definitions matching `db-schema.md`
+- Database initialization constants
 
 ---
 

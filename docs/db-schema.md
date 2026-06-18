@@ -52,6 +52,7 @@ Stores the unique names of all tags.
 | `id`        | INTEGER   | PRIMARY KEY AUTOINCREMENT                       | Unique identifier for the tag      |
 | `name`      | TEXT      | NOT NULL UNIQUE                                 | Name of the tag (e.g., "Health")   |
 | `created_at`| INTEGER   | NOT NULL DEFAULT (strftime('%s', 'now'))        | Unix timestamp of creation         |
+| `updated_at`| INTEGER   | NOT NULL DEFAULT (strftime('%s', 'now'))        | Unix timestamp of last update      |
 
 **Indexes:**
 *   `idx_tags_name` on `name` (for fast lookup and unique constraint enforcement).
