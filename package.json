@@ -1,0 +1,54 @@
+{
+  "name": "my-habits",
+  "version": "1.0.0",
+  "description": "`my-habits` is a lightweight, self-hosted web application designed for a single user to track daily habits and routines, visualize consistency, and analyze personal performance streaks. Built with SvelteKit and SQLite, it prioritizes speed, simplicity, and easy deployment on home servers like Unraid NAS.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lihuang1047/my-habits.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lihuang1047/my-habits/issues"
+  },
+  "homepage": "https://github.com/lihuang1047/my-habits#readme",
+  "dependencies": {
+    "@sveltejs/adapter-auto": "^7.0.1",
+    "@sveltejs/kit": "^2.66.0",
+    "@types/node": "^25.9.3",
+    "better-sqlite3": "^12.11.1",
+    "date-fns": "^4.4.0",
+    "svelte": "^5.56.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.5.5",
+    "@tailwindcss/postcss": "^4.3.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@typescript-eslint/eslint-plugin": "^8.61.1",
+    "@typescript-eslint/parser": "^8.61.1",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-svelte": "^3.19.0",
+    "postcss": "^8.5.15",
+    "prettier": "^3.8.4",
+    "svelte-preprocess": "^6.0.5",
+    "tailwindcss": "^4.3.1"
+  }
+}

@@ -98,6 +98,11 @@ dist
 # Sveltekit cache directory
 .svelte-kit/
 
+# Database files
+data/
+*.sqlite
+*.sqlite-*
+
 # vitepress build output
 **/.vitepress/dist
 
