@@ -106,10 +106,10 @@
 					bind:value={newTagName}
 					class="flex-1 px-3 py-2 border border-zinc-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
 					placeholder="New tag name"
-					on:keydown={(e) => e.key === 'Enter' && createTag()} />
+					onkeydown={(e) => e.key === 'Enter' && createTag()} />
 				<button
 					class="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition-colors"
-					on:click={createTag}>
+					onclick={createTag}>
 					Add Tag
 				</button>
 			</div>
@@ -124,7 +124,7 @@
 							<span class="text-zinc-700">{tag.name}</span>
 							<button
 								class="text-zinc-600 hover:text-red-600 transition-colors"
-								on:click={() => deleteTag(tag.id)}>
+								onclick={() => deleteTag(tag.id)}>
 								Delete
 							</button>
 						</div>
@@ -141,7 +141,7 @@
 					<h3 class="text-sm font-medium text-zinc-700 mb-2">Export Data</h3>
 					<button
 						class="bg-zinc-200 text-zinc-700 px-4 py-2 rounded-lg hover:bg-zinc-300 transition-colors"
-						on:click={exportData}>
+						onclick={exportData}>
 						Export All Data
 					</button>
 				</div>

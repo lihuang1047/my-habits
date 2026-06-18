@@ -73,7 +73,7 @@
 			<div class="flex items-center justify-between">
 				<button
 					class="text-zinc-600 hover:text-zinc-900 transition-colors"
-					on:click={() => changeDate(-1)}>
+					onclick={() => changeDate(-1)}>
 					← Previous
 				</button>
 				<div class="text-center">
@@ -86,7 +86,7 @@
 				</div>
 				<button
 					class="text-zinc-600 hover:text-zinc-900 transition-colors"
-					on:click={() => changeDate(1)}>
+					onclick={() => changeDate(1)}>
 					Next →
 				</button>
 			</div>
@@ -120,7 +120,7 @@
 								class="ml-4 w-8 h-8 rounded-full border-2 {logs.includes(selectedDate)
 									? 'bg-emerald-600 border-emerald-600 text-white'
 									: 'border-zinc-300 text-transparent hover:border-emerald-600'} transition-colors flex items-center justify-center"
-								on:click={() => toggleHabit(habit.id)}>
+								onclick={() => toggleHabit(habit.id)}>
 								{#if logs.includes(selectedDate)}
 									<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
 										<path

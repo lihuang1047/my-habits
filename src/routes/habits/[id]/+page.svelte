@@ -107,10 +107,10 @@
 							<input type="text" bind:value={editTags} class="w-full px-3 py-2 border border-zinc-300 rounded-lg" />
 						</div>
 						<div class="flex space-x-2">
-							<button class="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700" on:click={saveEdit}>
+							<button class="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700" onclick={saveEdit}>
 								Save
 							</button>
-							<button class="bg-zinc-200 text-zinc-700 px-4 py-2 rounded-lg hover:bg-zinc-300" on:click={() => (editing = false)}>
+							<button class="bg-zinc-200 text-zinc-700 px-4 py-2 rounded-lg hover:bg-zinc-300" onclick={() => (editing = false)}>
 								Cancel
 							</button>
 						</div>
@@ -130,7 +130,7 @@
 								{habit.archived ? 'Archived' : 'Active'} • Created {formatDate(new Date(habit.created_at * 1000), 'MMM d, yyyy')}
 							</div>
 						</div>
-						<button class="bg-zinc-200 text-zinc-700 px-4 py-2 rounded-lg hover:bg-zinc-300" on:click={() => (editing = true)}>
+						<button class="bg-zinc-200 text-zinc-700 px-4 py-2 rounded-lg hover:bg-zinc-300" onclick={() => (editing = true)}>
 							Edit
 						</button>
 					</div>

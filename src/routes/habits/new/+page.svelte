@@ -91,7 +91,7 @@
 							<button
 								type="button"
 								class="w-10 h-10 rounded {activeDays[index] === '1' ? 'bg-emerald-600 text-white' : 'bg-zinc-200 text-zinc-700'} hover:opacity-80 transition-opacity"
-								on:click={() => setActiveDay(index, activeDays[index] === '1' ? '0' : '1')}>
+								onclick={() => setActiveDay(index, activeDays[index] === '1' ? '0' : '1')}>
 								{day.charAt(0)}
 							</button>
 						</div>
@@ -119,7 +119,7 @@
 				<button
 					class="flex-1 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition-colors disabled:opacity-50"
 					disabled={loading}
-					on:click={createHabit}>
+					onclick={createHabit}>
 					{loading ? 'Creating...' : 'Create Habit'}
 				</button>
 				<a
