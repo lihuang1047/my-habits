@@ -147,7 +147,7 @@
 				</div>
 				<div>
 					<h3 class="text-sm font-medium text-zinc-700 mb-2">Import Data</h3>
-					<input type="file" accept=".json" on:change={importData} class="text-sm text-zinc-600" />
+					<input type="file" accept=".json" onchange={importData} class="text-sm text-zinc-600" />
 				</div>
 			</div>
 		</div>

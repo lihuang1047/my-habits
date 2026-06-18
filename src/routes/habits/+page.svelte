@@ -57,7 +57,7 @@
 
 		<div class="mb-4">
 			<label class="flex items-center space-x-2">
-				<input type="checkbox" bind:checked={showArchived} on:change={toggleArchived} />
+				<input type="checkbox" bind:checked={showArchived} onchange={toggleArchived} />
 				<span class="text-zinc-700">Show archived habits</span>
 			</label>
 		</div>
